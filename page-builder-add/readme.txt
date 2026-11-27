@@ -2,10 +2,10 @@
 Contributors: pluginops
 Tags: landing page builder, coming soon page, maintenance mode page, lead page, page builder
 Requires at least: 4.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.0
 Donate link : https://pluginops.com/page-builder/
-Stable tag: 1.5.3.8
+Stable tag: 1.5.3.9
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
